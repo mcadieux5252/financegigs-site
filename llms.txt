@@ -8,6 +8,7 @@
 
 ## Blog
 - [FinanceGigs Blog](https://financegigs.ai/blog): plain answers to career questions, from our own job posting data.
+- [How many finance jobs are remote in 2026?](https://financegigs.ai/blog/remote-finance-jobs-2026): How many U.S. finance roles are fully remote, hybrid or on-site in 2026, by level, by type of role (FP&A, accounting, controller, treasury) and by state.
 - [SAP, Oracle or NetSuite: which finance software do employers use?](https://financegigs.ai/blog/finance-software-sap-oracle-netsuite): How often U.S. finance job postings name SAP, Oracle, NetSuite, Hyperion, Anaplan, Power BI and Excel in 2026, by level and by type of role.
 - [How fast do finance jobs fill, and when should you apply?](https://financegigs.ai/blog/how-fast-finance-jobs-fill): How long U.S. finance roles stay up on employers' career sites, how many come down within one and two weeks, and which days employers post most.
 - [How are finance teams actually using AI?](https://financegigs.ai/blog/ai-in-finance-teams): How often U.S. finance job postings mention AI or ask for AI skills in 2026, by level, and which close, FP&A and audit work it sits beside.
